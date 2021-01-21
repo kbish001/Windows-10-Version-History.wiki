@@ -14,4 +14,4 @@ Version 1909, announced as the Windows 10 November 2019 Update, codenamed 19H2. 
 Version 2004, named the Windows 10 May 2020 Update, codenamed 20H1. It introduces several new features such as renaming virtual desktops, GPU temperature control and type of disk on task manager, chat-based interface and window appearance for Cortana, and cloud reinstalling and quick searches (depends from region) for search home.
 Version 20H2, named the Windows 10 October 2020 Update, Codenamed 20H2. It introduces resizing the start menu panels, a graphic mode for Calculator, process architecture view on task manager's Details pane, and optional drivers delivery from Windows Update and an updated in-use location icon on taskbar.
 
-Source Wikipedia: 
+Source Wikipedia: https://en.wikipedia.org/wiki/Microsoft_Windows_version_history#Windows_10_and_Server_2016
