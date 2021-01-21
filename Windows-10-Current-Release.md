@@ -4,5 +4,6 @@ Windows 10 is the current release of the Microsoft Windows operating system. Unv
 
 So far, nine major versions of Windows 10 have been released, with the version 19H2 being the latest stable release, and 20H2 as the latest preview version.
 
+Source: Wikipedia;  https://en.wikipedia.org/wiki/Microsoft_Windows_version_history#Windows_10_and_Server_2016
 
 
